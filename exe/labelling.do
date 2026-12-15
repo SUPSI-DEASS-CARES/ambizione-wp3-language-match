@@ -107,7 +107,7 @@ label var quintile_tertiary "MedStat tertiary educatiational attainment"
 label define quintedu 1 "Quintile 1" 2 "Quintile 2" 3 "Quintile 3" 4 "Quintile 4" 5 "Quintile 5"
 label values quintile_tertiary quintedu
 
-label define prevlab 0 "0" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5 or more"
+label define prevlab 0 "0" 1 "1" 2 "2" 3 "3" 4 "4" 5 "6 or more"
 label values visits_prior12 prevlab
 label variable visits_prior12 "ED visits in the prev. 12 months"
 label define binany 0 "No" 1 "Yes"
